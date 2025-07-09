@@ -11,12 +11,12 @@ InsuGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Ers
 _Demnächst verfügbar_ 
 
 <br />_Screenshot Eingabeformular_:
-![hauptfenseter](https://github.com/user-attachments/assets/52cd82a0-9d30-4880-9e27-cd00e9b01fe3)
 
+![hauptfenseter](https://github.com/user-attachments/assets/4028e791-2c78-4eea-9d91-fe03cff1d520)
 
 _Automatisch erzeugte PDF-Datei_:
+![pdf](https://github.com/user-attachments/assets/3ddb6411-0d4a-46a4-97f6-4217ba89f649)
 
-![pdf](https://github.com/user-attachments/assets/0f6c2906-67ab-470f-8ad2-446ec8d5d293)
 
 
 

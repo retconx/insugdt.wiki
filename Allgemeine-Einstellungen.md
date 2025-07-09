@@ -4,7 +4,7 @@ In diesem Textfeld kann der Name der den Insulinspritzplan erstellenden Einricht
 # Standard-Blutzuckereinheit
 Hier kann die Blutzuckereinheit angegeben werden, mit der InsuGDT standardmäßig gestartet werden soll.
 
-# Dokumentationsverwaltung<sup>1)</sup>
+# Dokumentationsverwaltung
 ## Archivierungsverzeichnis
 Verzeichnis, in dem die letzten drei Insulinspritzplanparameter gespeichert werden und bei zukünftigen Dokumentationen für das Vor-Ausfüllen des Eingabeformulars zur Verfügung zu stehen. Bei Verwendung von InsuGDT auf mehreren PCs innerhalb eines Netzwerkes empfiehlt sich die Auswahl einer Netzwerkfreigabe, so dass von allen PCs auf die gespeicherten Insulinspritzplanparameter zugegriffen werden kann.
 <br />**Wichtiger Hinweis:** Das Archivierungsverzeichnis muss sich vom Programmverzeichnis unterscheiden und darf sich nicht innerhalb des Programmverzeichnisses befinden.
@@ -12,7 +12,7 @@ Verzeichnis, in dem die letzten drei Insulinspritzplanparameter gespeichert werd
 ## Vorherige Dokumentation laden (falls vorhanden)
 Bei gesetztem Häkchen sucht InsuGDT nach dem Programmstart im oben angegebenen Archivierungsverzeichnis, ob frühere Insulinspritzplanparameter zum Vor-Ausfüllen des Eingabeformulars zur Verfügung stehen.
 
-# PDF-Erstellung<sup>1)</sup>
+# PDF-Erstellung
 ## PDF erstellen und per GDT übertragen
 Bei gesetztem Häkchen erstellt InsuGDT ein A4-seitiges PDF-Dokument des Insulinspritzplans und übergibt dieses per GDT mit dem Standardnamen „Insulinpritzplan“ (GDT-Feldkennung 6204) an das Praxisverwaltungssystem (PVS).
 
@@ -34,8 +34,6 @@ Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters einge
 
 ## Automatisch auf Update prüfen
 Ist dieses Häkchen gesetzt, prüft InsuGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.
-
-> <sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann (siehe auch [Kosten](https://github.com/retconx/insugdt/wiki/Kosten)).
  
 # Beispiel
 ![einstellungenAllgemein](https://github.com/user-attachments/assets/94eca668-f6b0-4dde-a70e-20947102d50e)

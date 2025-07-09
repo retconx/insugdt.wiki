@@ -15,6 +15,7 @@ _Demnächst verfügbar_
 ![hauptfenseter](https://github.com/user-attachments/assets/4028e791-2c78-4eea-9d91-fe03cff1d520)
 
 _Automatisch erzeugte PDF-Datei_:
+
 ![pdf](https://github.com/user-attachments/assets/3ddb6411-0d4a-46a4-97f6-4217ba89f649)
 
 

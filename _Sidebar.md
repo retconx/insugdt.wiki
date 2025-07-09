@@ -5,3 +5,5 @@
 * [Download und Einrichtung](https://github.com/retconx/insugdt/wiki/Download-und-Einrichtung)
 
 * [Allgemeine Einstellungen](https://github.com/retconx/insugdt/wiki/Allgemeine-Einstellungen)
+
+*[GDT-Einstellungen](https://github.com/retconx/insugdt/wiki/GDT%E2%80%90Einstellungen)

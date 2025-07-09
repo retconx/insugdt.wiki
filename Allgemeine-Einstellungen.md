@@ -1,5 +1,16 @@
 # Name der Einrichtung
-In diesem Textfeld kann der Name der den Dosierungsplan erstellenden Einrichtung eingetragen werden. Dieser Name erscheint optional auf dem Dosierungsplan (siehe unten).
+In diesem Textfeld kann der Name der den Insulinspritzplan erstellenden Einrichtung eingetragen werden. Dieser Name erscheint optional auf dem Insulinspritzplan (siehe unten).
+
+# Standard-Blutzuckereinheit
+Hier kann die Blutzuckereinheit angegeben werden, mit der InsuGDT standardmäßig gestartet werden soll.
+
+# Dokumentationsverwaltung<sup>1)</sup>
+## Archivierungsverzeichnis
+Verzeichnis, in dem die letzten drei Insulinspritzplanparameter gespeichert werden und bei zukünftigen Dokumentationen für das Vor-Ausfüllen des Eingabeformulars zur Verfügung zu stehen. Bei Verwendung von InsuGDT auf mehreren PCs innerhalb eines Netzwerkes empfiehlt sich die Auswahl einer Netzwerkfreigabe, so dass von allen PCs auf die gespeicherten Insulinspritzplanparameter zugegriffen werden kann (siehe Abbildung oben).
+<br />**Wichtiger Hinweis:** Das Archivierungsverzeichnis muss sich vom Programmverzeichnis unterscheiden und darf sich nicht innerhalb des Programmverzeichnisses befinden.
+
+## Vorherige Dokumentation laden
+Bei gesetztem Häkchen sucht GeriGDT nach dem Programmstart im oben angegebenen Archivierungsverzeichnis, ob frühere Assessments zum Vor-Ausfüllen des Assessmentformulars zur Verfügung stehen.
 
 # PDF-Erstellung<sup>1)</sup>
 ## PDF erstellen und per GDT übertragen

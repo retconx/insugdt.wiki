@@ -6,4 +6,5 @@
 ![t2medGdt4](https://github.com/user-attachments/assets/9ee0584c-4b07-4cc3-8fa5-cdae6dc147f8)
 <br /><br />**Wichtiger Hinweis für MacOS-NutzerInnen:** Läuft der T2med-Client auf einem Apple-PC, muss bei der Geräteanbindung als Programm /usr/bin/open eingetragen werden. Der Pfad zum eigentlichen Programm, in diesem Fall also zu InsuGDT.app, wird als Parameter eingetragen:
 
-<img width="611" alt="Bildschirmfoto 2023-11-05 um 08 05 50" src="https://github.com/retconx/dosisgdt/assets/97043467/cd7f3bb4-adf8-4caa-8bd8-fea17875c9dc">
+![t2medGdtMac](https://github.com/user-attachments/assets/1d57dfb4-91db-4c60-a343-fa65e2a2e6cf)
+

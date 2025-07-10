@@ -18,4 +18,6 @@
 
 * [Update](https://github.com/retconx/insugdt/wiki/Update)
 
-*[Deinstallation](https://github.com/retconx/insugdt/wiki/Deinstallation)
+* [Deinstallation](https://github.com/retconx/insugdt/wiki/Deinstallation)
+
+* [Kosten](https://github.com/retconx/insugdt/wiki/Kosten)

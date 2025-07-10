@@ -30,7 +30,7 @@ Wichtiger Hinweis: Das Vorlagen-Verzeichnis muss sich vom Programmverzeichnis un
 # Update
 
 ## Updater-Pfad
-Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters eingetragen werden: gdttoolsupdater.exe (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux). Nähere Informationen hierzu finden Sie im [GDT-Tools Updater Wiki](https://github.com/retconx/gdttoolsupdater/wiki).
+Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters eingetragen werden: gdttoolsupdater.exe (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux). Nähere Informationen hierzu finden Sie im [GDT-Tools Updater Wiki](https://github.com/retconx/gdttoolsupdater/wiki). Bitte beachten Sie, dass für ein Update von InsuGDT mindestens die Version 1.1.0 des GdtTools-Updaters erforderlich ist.
 
 ## Automatisch auf Update prüfen
 Ist dieses Häkchen gesetzt, prüft InsuGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.

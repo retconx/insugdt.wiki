@@ -6,5 +6,4 @@
 ![t2medGdt4](https://github.com/user-attachments/assets/9ee0584c-4b07-4cc3-8fa5-cdae6dc147f8)
 <br /><br />**Wichtiger Hinweis für MacOS-NutzerInnen:** Läuft der T2med-Client auf einem Apple-PC, muss bei der Geräteanbindung als Programm /usr/bin/open eingetragen werden. Der Pfad zum eigentlichen Programm, in diesem Fall also zu InsuGDT.app, wird als Parameter eingetragen:
 
-![t2medGdtMac](https://github.com/user-attachments/assets/1d57dfb4-91db-4c60-a343-fa65e2a2e6cf)
-
+<img width="611" alt="t2med" src="https://github.com/user-attachments/assets/1d57dfb4-91db-4c60-a343-fa65e2a2e6cfc">

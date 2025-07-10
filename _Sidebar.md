@@ -21,3 +21,5 @@
 * [Deinstallation](https://github.com/retconx/insugdt/wiki/Deinstallation)
 
 * [Kosten](https://github.com/retconx/insugdt/wiki/Kosten)
+
+* [PVS-spezifische GDT-Einstellungen](https://github.com/retconx/insugdt/wiki/Spezifische-GDT%E2%80%90Einstellungen)

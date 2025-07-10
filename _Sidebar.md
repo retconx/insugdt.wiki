@@ -15,3 +15,5 @@
 * [Insulinspritzplan-Vorlagen](https://github.com/retconx/insugdt/wiki/Insulinspritzplan%E2%80%90Vorlagen)
 
 * [Technische Details](https://github.com/retconx/insugdt/wiki/Technische-Details)
+
+* [Update](https://github.com/retconx/insugdt/wiki/Update)

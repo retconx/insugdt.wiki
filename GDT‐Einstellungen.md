@@ -11,5 +11,6 @@ Auswahl aus den drei in der GDT-Definition zur Verfügung stehenden Zeichensatzc
 <br /><br/>**Wichtiger Hinweis:** Damit Änderungen der GDT-Einstellungen zuverlässig wirksam werden, sollte InsuGDT anschließend beendet und neu gestartet werden. Ein entsprechendes Dialogfeld wird gegebenenfalls angezeigt.
 
 # Beispiel
-![einstellungenGdt](https://github.com/user-attachments/assets/709cee8c-d330-4558-acad-f673adb67463)
+![einstellungenGdt](https://github.com/user-attachments/assets/5fbe565b-244a-43d7-b26f-3f5870c88fd2)
+
 

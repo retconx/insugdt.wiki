@@ -11,3 +11,5 @@
 * [LANR/Lizenzschlüssel](https://github.com/retconx/insugdt/wiki/LANR-Lizenzschlüssel)
 
 * [Einstellungen importieren und exportieren](https://github.com/retconx/insugdt/wiki/Einstellungen-importieren-und-exportieren)
+
+* [Insulinspritzplan-Vorlagen](https://github.com/retconx/insugdt/wiki/Insulinspritzplan%E2%80%90Vorlagen)

@@ -10,4 +10,4 @@
 
 * [LANR/Lizenzschlüssel](https://github.com/retconx/insugdt/wiki/LANR-Lizenzschlüssel)
 
-* [Einstellungen importieren und exportieren[(https://github.com/retconx/insugdt/wiki/Einstellungen-importieren-und-exportieren)
+* [Einstellungen importieren und exportieren](https://github.com/retconx/insugdt/wiki/Einstellungen-importieren-und-exportieren)

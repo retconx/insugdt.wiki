@@ -12,6 +12,8 @@
 
 * [Einstellungen importieren und exportieren](https://github.com/retconx/insugdt/wiki/Einstellungen-importieren-und-exportieren)
 
+* [Anwendung](https://github.com/retconx/insugdt/wiki/Anwendung)
+
 * [Insulinspritzplan-Vorlagen](https://github.com/retconx/insugdt/wiki/Insulinspritzplan%E2%80%90Vorlagen)
 
 * [Technische Details](https://github.com/retconx/insugdt/wiki/Technische-Details)

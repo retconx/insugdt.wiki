@@ -2,6 +2,7 @@
 In diesem Textfeld kann der Name der den Insulinspritzplan erstellenden Einrichtung eingetragen werden. Dieser Name erscheint optional auf dem Insulinspritzplan (siehe unten).
 
 # Formularvorgaben
+In diesem Bereich lassen sich Voreinstellungen des Eingabeformulars anpassen.
 ## Blutzuckereinheit
 Hier kann die Blutzuckereinheit angegeben werden, mit der InsuGDT standardmäßig gestartet werden soll.
 ## BE-Faktor-Standardänderungsschritt

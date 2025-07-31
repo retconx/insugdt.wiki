@@ -4,8 +4,8 @@ In diesem Textfeld kann der Name der den Insulinspritzplan erstellenden Einricht
 # Formularvorgaben
 ## Blutzuckereinheit
 Hier kann die Blutzuckereinheit angegeben werden, mit der InsuGDT standardmäßig gestartet werden soll.
-## BE-Einheit-Standardänderungsschritt
-Hier wird festglegt, in welchen Schritten die BE-Einheiten
+## BE-Faktor-Standardänderungsschritt
+Hier wird festglegt, in welchen Schritten die BE-Faktoren über die kleinen Textfeldpfeile nach oben/unten erhöht/erniedrigt werden.
 
 # Dokumentationsverwaltung
 ## Archivierungsverzeichnis

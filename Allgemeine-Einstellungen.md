@@ -1,7 +1,7 @@
 # Name der Einrichtung
 In diesem Textfeld kann der Name der den Insulinspritzplan erstellenden Einrichtung eingetragen werden. Dieser Name erscheint optional auf dem Insulinspritzplan (siehe unten).
 
-# Standard-Blutzuckereinheit
+# Formularvorgaben
 Hier kann die Blutzuckereinheit angegeben werden, mit der InsuGDT standardmäßig gestartet werden soll.
 
 # Dokumentationsverwaltung

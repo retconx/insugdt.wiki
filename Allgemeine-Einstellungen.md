@@ -36,5 +36,5 @@ Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters einge
 Ist dieses Häkchen gesetzt, prüft InsuGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.
  
 # Beispiel
-![einstellungenAllgemein](https://github.com/user-attachments/assets/94eca668-f6b0-4dde-a70e-20947102d50e)
+<img width="502" height="800" alt="einstellungenAllgemein" src="https://github.com/user-attachments/assets/47afad18-09b1-45a8-ba15-8a2035a798bb" />
 

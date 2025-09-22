@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/4af9da7f-a831-404e-a3cd-7136dd1e1169
 
 _Automatisch erzeugte PDF-Datei_:
 
-<img width="1248" height="1654" alt="pdf" src="https://github.com/user-attachments/assets/e75557eb-83fe-438d-bf6f-8bd86fb4a5db" />
+<img alt="pdf" src="https://github.com/user-attachments/assets/e75557eb-83fe-438d-bf6f-8bd86fb4a5db" />
 
 
 

@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/4af9da7f-a831-404e-a3cd-7136dd1e1169
 
 <br />_Screenshot Eingabeformular_:
 
-<img alt="hauptfenster" src="https://github.com/user-attachments/assets/80c8c4f5-f890-4eee-9d2b-fc8d046595be" />
+<img alt="hauptfenster" src="https://github.com/user-attachments/assets/424e3cca-4803-42a0-ab62-8c6c3b37aa66" />
 
 _Automatisch erzeugte PDF-Datei_:
 

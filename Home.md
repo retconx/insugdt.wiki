@@ -16,7 +16,7 @@ https://github.com/user-attachments/assets/436d30cf-b941-4e94-a74b-cedad9b91e4a
 
 _Automatisch erzeugte PDF-Datei_:
 
-<img alt="pdf" src="https://github.com/user-attachments/assets/c42c9828-ee31-4310-a56e-01b3bc88bd75" />
+<img alt="screenshotInsuGdtPdf" src="https://github.com/user-attachments/assets/d153b152-9ef9-47d2-84ef-df3276089478" />
 
 
 

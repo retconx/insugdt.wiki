@@ -12,11 +12,11 @@ https://github.com/user-attachments/assets/436d30cf-b941-4e94-a74b-cedad9b91e4a
 
 <br />_Screenshot Eingabeformular_:
 
-<img alt="hauptfenster" src="https://github.com/user-attachments/assets/2bc67d10-814d-4c72-be7c-0843d18d55ac" />
+<img alt="screenshotInsuGdt" src="https://github.com/user-attachments/assets/600cda04-b290-4c87-8b00-f6e37e917aaf" />
 
 _Automatisch erzeugte PDF-Datei_:
 
-<img alt="screenshotInsuGdtPdf" src="https://github.com/user-attachments/assets/d153b152-9ef9-47d2-84ef-df3276089478" />
+<img alt="screenshotInsuGdtPdf" src="https://github.com/user-attachments/assets/d17423c9-20e3-47a4-8c1f-d39e239a1989" />
 
 
 

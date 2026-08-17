@@ -4,13 +4,13 @@
 
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/insugdt/releases/download/v1.4.1/InsuGDT.zip
+https://github.com/retconx/insugdt/releases/download/v1.4.2/InsuGDT.zip
 ## MacOS
-https://github.com/retconx/insugdt/releases/download/v1.4.1/InsuGDT.app.zip
+https://github.com/retconx/insugdt/releases/download/v1.4.2/InsuGDT.app.zip
 ## Linux
-https://github.com/retconx/insugdt/releases/download/v1.4.1/InsuGDT_ARM64.tar.gz
+https://github.com/retconx/insugdt/releases/download/v1.4.2/InsuGDT_ARM64.tar.gz
 
-https://github.com/retconx/insugdt/releases/download/v1.4.1/InsuGDT_x86_64.tar.gz
+https://github.com/retconx/insugdt/releases/download/v1.4.2/InsuGDT_x86_64.tar.gz
 
 # 2. zip-Dateien entpacken
 ## Windows
